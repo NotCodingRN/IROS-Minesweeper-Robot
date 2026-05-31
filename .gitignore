@@ -1,0 +1,23 @@
+# OS/editor files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.log
+
+# Arduino local output
+build/
+*.elf
+*.hex
+*.eep
+*.map
+
+# CAD/editor temporary files
+~$*
+*.bak
+*.tmp
+
+# Original compressed archives are kept outside the repo;
+# extracted source/design files are committed instead.
+*.rar
+*.zip
